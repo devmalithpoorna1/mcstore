@@ -1,0 +1,33 @@
+@keyframes index-anim {
+    0% {
+        transform: translateY(0px);
+    }
+
+    100% {
+        transform: translateY(400px);
+        animation-direction: inherit;
+    }
+}
+@keyframes in-na {
+    0%{
+        transform: translateY(-300px);
+    }
+    100%{
+        transform: translateY(-0px);
+    }
+}
+
+
+.AdminStockList{
+    animation: StockTableList 2s ease;
+    transition: all 0.5s ease;
+}
+
+@keyframes StockTableList {
+    0%{
+        transform: translateY(-25px);
+    }
+    100%{
+        transform: translateY(0px);
+    }
+}

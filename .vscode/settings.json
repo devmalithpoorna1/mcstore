@@ -1,0 +1,9 @@
+{
+    "editor.cursorStyle": "line",
+    "typescript.inlayHints.functionLikeReturnTypes.enabled": true,
+    "typescript.inlayHints.enumMemberValues.enabled": true,
+    "liveServer.settings.port": 5501,
+    "editor.minimap.showMarkSectionHeaders": true,
+    "editor.minimap.autohide": "none",
+    "editor.minimap.enabled": true
+}

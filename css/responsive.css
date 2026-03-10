@@ -1,0 +1,71 @@
+@media (max-width:660px){
+    .in-na-h1{
+        font-size: 4em;
+    }
+    .in-btn{
+        width: 80%;
+    }
+}
+@media (max-width:500px){
+
+    .in-btn-a{
+        font-size: 1.4em;
+}
+}
+@media (max-width:470px){
+    .in-na-h1{
+        font-size: 2.4em;
+    }
+    .in-na-h3{
+        font-size: 1.4em;
+    }
+}
+
+
+/* User Report Css */
+
+
+@media (max-width:660px) {
+    .Selledashh1{
+        font-family: "Salsa", cursive;
+        font-size: 2.4em;
+    }
+}
+@media (max-width:400px) {
+    .Selledashh1{
+        font-family: "Salsa", cursive;
+        font-size: 1.7em;
+    }
+}
+
+/* Cart Nevigation */
+
+@media (max-width:702px) {
+    .singsebannh3{
+        font-size: 4em;
+    }
+}
+@media (max-width:470px) {
+    .singsebannh3{
+        font-size: 2.5em;
+    }
+}
+/* Admin DashBoard */
+
+@media (max-width:510px) {
+    .admcardbody{
+        width: 98%;
+        height: 60px;
+        flex-direction: row;
+        justify-content: center;
+    }
+    .admcadh1{
+        margin-left: 10px;
+    }
+}
+
+
+
+
+/* FollowPage */
+
